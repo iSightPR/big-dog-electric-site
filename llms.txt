@@ -1,9 +1,51 @@
 # Big Dog Electric LLC
 
-Big Dog Electric LLC provides commercial, residential and industrial electrical work in Colorado Springs, Colorado. The site describes upgrades, generators, solar systems and EV chargers, including EV charging circuits for businesses and fleets. It notes twenty-seven years in the trade and master-electrician experience.
+Big Dog Electric LLC provides electrical work in Colorado Springs, Colorado. Big Dog Electric brings twenty-seven years in the trade and master-electrician experience.
 
-Contact: Samantha Benson, (719) 460-2162.
+Services
+- Commercial electrical work for operating spaces, improvements, and growing loads.
+- Residential electrical work for homes and residential projects.
+- Industrial electrical work for demanding systems and facilities.
+- Electrical upgrades for panels, circuits, service capacity, and modern electrical needs.
+- Backup-power planning and generator electrical work.
+- Electrical support for solar systems and connected equipment.
+- EV charging circuits for homes, businesses, and vehicle fleets.
 
-Canonical pages:
+Contact and business details
+- Business: Big Dog Electric LLC
+- Based in: Colorado Springs, Colorado
+- Contact: Samantha Benson
+- Phone: (719) 460-2162
+- Website: https://bigdogelectrical.com/
+- Google Maps business profile: https://www.google.com/maps/place/?q=place_id:ChIJ6SB4QF9HE4cRD5wVglQSkJY
+- Facebook: https://www.facebook.com/people/BIG-DOG-Electric-LLC/100089293635966/
+- Better Business Bureau: https://www.bbb.org/us/co/colorado-springs/profile/electrical-contractors/big-dog-electric-llc-0785-1000028438
+
+Homepage questions and answers
+Q: What electrical services does Big Dog Electric provide?
+A: Big Dog Electric works across commercial, residential and industrial electrical projects, plus upgrades, generators, solar systems and EV chargers.
+
+Q: Where is Big Dog Electric based?
+A: Big Dog Electric is based in Colorado Springs, Colorado.
+
+Q: How much experience does Big Dog Electric have?
+A: Big Dog Electric brings twenty-seven years in the trade and master-electrician experience.
+
+Q: Can Big Dog Electric help with commercial electrical work?
+A: Yes. Big Dog Electric handles electrical work for commercial operating spaces, including improvements, panels, circuits and EV charging circuits.
+
+Q: Does Big Dog Electric work on EV charging circuits?
+A: Yes. Big Dog Electric handles EV charging circuits for homes, businesses and vehicle fleets.
+
+Q: How can I contact Big Dog Electric?
+A: Contact Samantha Benson at (719) 460-2162 to discuss an electrical project.
+
+Canonical pages
 - https://bigdogelectrical.com/
 - https://bigdogelectrical.com/services/commercial-electrical/
+- https://bigdogelectrical.com/services/residential-electrical/
+- https://bigdogelectrical.com/services/industrial-electrical/
+- https://bigdogelectrical.com/services/electrical-upgrades/
+- https://bigdogelectrical.com/services/generator-installation/
+- https://bigdogelectrical.com/services/solar-electrical/
+- https://bigdogelectrical.com/services/ev-charger-installation/
