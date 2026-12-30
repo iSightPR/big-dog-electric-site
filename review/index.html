@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Leave a Google Review | Big Dog Electric</title>
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/mobile-call.css">
+  <script defer src="/mobile-call.js"></script>
+  <style>
+    @font-face{font-family:"BDE Anton";src:url("/big-dog-electric/fonts/anton-400.woff2");font-display:swap}
+    @font-face{font-family:"BDE Barlow";src:url("/big-dog-electric/fonts/barlow-400.woff2");font-display:swap}
+    @font-face{font-family:"BDE Barlow";src:url("/big-dog-electric/fonts/barlow-600.woff2");font-weight:600;font-display:swap}
+    body{margin:0;text-align:center;background:#070708;color:#f8f7f4;font:18px/1.5 "BDE Barlow",sans-serif}
+    main{padding:32px 20px}
+    h1{margin:20px auto;max-width:18ch;font:400 clamp(36px,7vw,64px)/1.08 "BDE Anton",sans-serif;text-transform:uppercase;text-wrap:balance}
+    a{color:inherit;text-underline-offset:4px}
+    .action{display:inline-block;padding:19px 24px;background:#ed1f2c;color:white;font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+    .action:hover{background:white;color:#070708}
+    .qr{display:block;margin:22px auto 0;width:min(208px,100%)}
+    small,footer{color:#d8d8d4;font-size:15px}
+    footer{border-top:1px solid #ffffff30;padding:20px}
+  </style>
+</head>
+<body>
+  <main>
+    <a href="/"><img src="/big-dog-electric/circuit-mastiff.png" width="96" alt="Big Dog Electric home"></a>
+    <h1>Thank you for choosing Big Dog Electric!</h1>
+    <p>Would you share your experience with us in a Google review?</p>
+    <a class="action" href="https://search.google.com/local/writereview?placeid=ChIJ6SB4QF9HE4cRD5wVglQSkJY">Leave a Google Review</a>
+    <p id="notice" hidden><small>Taking you to Google in a few seconds…</small></p>
+    <noscript><p><a href="https://search.google.com/local/writereview?placeid=ChIJ6SB4QF9HE4cRD5wVglQSkJY">Open Google reviews</a></p></noscript>
+    <img class="qr" src="/review/review-qr.png" alt="QR code to leave Big Dog Electric a Google review">
+  </main>
+  <footer><a href="https://search.google.com/local/writereview?placeid=ChIJ6SB4QF9HE4cRD5wVglQSkJY">Leave a Google Review</a></footer>
+  <script>
+    document.getElementById("notice").hidden = false;
+    setTimeout(() => location.replace("https://search.google.com/local/writereview?placeid=ChIJ6SB4QF9HE4cRD5wVglQSkJY"), 5000);
+  </script>
+</body>
+</html>
