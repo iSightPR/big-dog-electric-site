@@ -117,6 +117,7 @@
 
     const submit = guard(e => {
       const form = e.target;
+      if (form.elements?.namedItem("_honey")?.value) return;
       const label = ["id", "class", "name", "aria-label", "action", "role"]
         .map(attr => form.getAttribute(attr) || "").join(" ");
       if (/search|newsletter|subscribe|mailing.list/i.test(label) ||
